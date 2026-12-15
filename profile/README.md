@@ -3,8 +3,8 @@
 Windows internals training, consulting, and open-source tools.
 
 [![Website](https://img.shields.io/badge/Website-004E8C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://windows-internals.com/)
-[![Training](https://img.shields.io/badge/Training-5C2D91?style=for-the-badge&logo=bookstack&logoColor=white)](https://windows-internals.com/trainings/)
-[![Contact](https://img.shields.io/badge/Contact-107C10?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:training@windows-internals.com)
+[![Training](https://img.shields.io/badge/Training-5C2D91?style=for-the-badge&logo=bookstack&logoColor=white)](https://windows-internals.com/pages/training-services/)
+[![Contact](https://img.shields.io/badge/Contact-107C10?style=for-the-badge&logo=maildotru&logoColor=white)](https://windows-internals.com/contact-us/)
 
 ## About Winsider
 
